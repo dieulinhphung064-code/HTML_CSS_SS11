@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #c0392b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+}
+
+header .logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    justify-content: center;
+}
+
+.hero-text {
+    width: 45%;
+}
+
+.hero-text h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.hero-img img {
+    width: 400px;
+    border-radius: 8px;
+}
+
+.menu {
+    background-color:white;
+    padding: 50px 60px;
+    text-align: center;
+}
+
+.menu h2 {
+    color: #c0392b;
+    margin-bottom: 30px;
+}
+
+.menu-list {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.menu-item {
+    background: #f9f5f0;
+    width: 220px;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.menu-item img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.menu-item h3 {
+    margin: 10px 0;
+}
+
+.price {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
